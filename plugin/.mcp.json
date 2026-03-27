@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "telegram_channel": {
+      "type": "http",
+      "url": "http://127.0.0.1:3326/mcp",
+      "note": "Local Telegram MCP daemon. Start the server from this repository, then point Codex to this localhost URL."
+    }
+  }
+}

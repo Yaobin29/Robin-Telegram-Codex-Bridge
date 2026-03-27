@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+*.pid
+.env
+.venv/
+__pycache__/
+*.pyc
+chat_session_bindings*.json

@@ -1,0 +1,41 @@
+{
+  "name": "telegram",
+  "version": "0.1.0",
+  "description": "Repo-local Telegram plugin that packages the Robin Telegram channel control plane plus shared capability tools such as chat binding, routing support, and Obsidian clipping.",
+  "author": {
+    "name": "Yaobin Wu",
+    "url": "https://github.com/Yaobin29"
+  },
+  "homepage": "https://github.com/Yaobin29/telegram-codex-plugin",
+  "repository": "https://github.com/Yaobin29/telegram-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "mcp",
+    "communication",
+    "obsidian",
+    "routing"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Telegram",
+    "shortDescription": "Telegram transport, channel control, chat bindings, and Obsidian clipping for Robin.",
+    "longDescription": "Provides the local Telegram foundation for Robin: channel lifecycle control, Telegram message send utilities, chat-thread binding helpers, and the first shared business capability for clipping Telegram URLs into Obsidian Clippings. Skills should build on these tools instead of editing the bot runtime directly.",
+    "developerName": "Yaobin Wu",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Automation",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Yaobin29/telegram-codex-plugin",
+    "privacyPolicyURL": "https://github.com/Yaobin29/telegram-codex-plugin",
+    "termsOfServiceURL": "https://github.com/Yaobin29/telegram-codex-plugin",
+    "defaultPrompt": [
+      "Check whether my Telegram channel is online and show the current chat binding.",
+      "Save this Telegram URL to Obsidian Clippings and tell me where it went.",
+      "Send a short confirmation message back to my Telegram chat."
+    ],
+    "brandColor": "#229ED9"
+  }
+}
