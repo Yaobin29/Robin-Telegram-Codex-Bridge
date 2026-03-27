@@ -6,8 +6,8 @@
     "name": "Yaobin Wu",
     "url": "https://github.com/Yaobin29"
   },
-  "homepage": "https://github.com/Yaobin29/telegram-codex-plugin",
-  "repository": "https://github.com/Yaobin29/telegram-codex-plugin",
+  "homepage": "https://github.com/Yaobin29/Robin-Telegram-Codex-Bridge",
+  "repository": "https://github.com/Yaobin29/Robin-Telegram-Codex-Bridge",
   "license": "MIT",
   "keywords": [
     "telegram",
@@ -28,9 +28,9 @@
       "Automation",
       "Write"
     ],
-    "websiteURL": "https://github.com/Yaobin29/telegram-codex-plugin",
-    "privacyPolicyURL": "https://github.com/Yaobin29/telegram-codex-plugin",
-    "termsOfServiceURL": "https://github.com/Yaobin29/telegram-codex-plugin",
+    "websiteURL": "https://github.com/Yaobin29/Robin-Telegram-Codex-Bridge",
+    "privacyPolicyURL": "https://github.com/Yaobin29/Robin-Telegram-Codex-Bridge",
+    "termsOfServiceURL": "https://github.com/Yaobin29/Robin-Telegram-Codex-Bridge",
     "defaultPrompt": [
       "Check whether my Telegram channel is online and show the current chat binding.",
       "Save this Telegram URL to Obsidian Clippings and tell me where it went.",

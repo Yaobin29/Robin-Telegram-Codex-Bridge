@@ -1,4 +1,4 @@
-# telegram-codex-plugin
+# Robin-Telegram-Codex-Bridge
 
 Use Telegram as a lightweight remote entrypoint for Codex.
 
